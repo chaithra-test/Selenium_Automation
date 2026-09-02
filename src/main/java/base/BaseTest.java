@@ -12,6 +12,7 @@ public class BaseTest {
 	@BeforeMethod
 	public void setUp() {
 		driver = new ChromeDriver();
+		System.out.println("SUCCESS1");
 		driver.manage().window().maximize();
 		driver.get("https://www.gmail.com/");
 		
