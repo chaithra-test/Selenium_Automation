@@ -6,10 +6,10 @@ import base.BaseTest;
 import pages.LoginPage;
 
 public class LoginTest extends BaseTest{
-	System.out.println("SUCCESS1");
+	
 	@Test
 	public void testLogin() {
-		System.out.println("SUCCESS3");
+		System.out.println("SUCCESS2");
 		LoginPage login = new LoginPage(driver);
 	//	login.clicknext();
 		
